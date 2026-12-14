@@ -1,0 +1,1 @@
+export const GRAPHQL_ENDPOINT = `${import.meta.env.BASE_URL}graphql`; // define la ruta base de graphQL

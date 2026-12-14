@@ -1,0 +1,55 @@
+{
+  "name": "fitness-fm",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "dev:e2e": "vite --host localhost",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:e2e": "start-server-and-test \"npm run dev:e2e\" http://localhost:5173 \"npm run cypress:run\"",
+    "test:e2e:open": "start-server-and-test \"npm run dev:e2e\" http://localhost:5173 \"npm run cypress:open\""
+  },
+  "dependencies": {
+    "@apollo/client": "^4.3.10",
+    "@tailwindcss/vite": "^4.3.5",
+    "graphql": "^17.1.0",
+    "msw": "^2.15.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.4",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@vitest/coverage-v8": "4.1",
+    "cypress": "^16.5.1",
+    "eslint": "^10.15.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
+    "jsdom": "^27.4.0",
+    "start-server-and-test": "^3.0.13",
+    "vite": "^8.4.0",
+    "vitest": "4.1"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}
